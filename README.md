@@ -13,6 +13,10 @@
 
 </div>
 
+<div align="center">
+<img src="assets/codigo.svg" alt="Editor de código digitando a classe Kelvin" width="100%" />
+</div>
+
 ---
 
 ### 👨‍💻 Sobre mim
@@ -36,6 +40,11 @@ App que estou construindo na faculdade, com backend em **Spring Boot** e app em 
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=kelvinsilvaaa&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&locale=pt-br" />
 <img height="165" src="https://streak-stats.demolab.com?user=kelvinsilvaaa&theme=tokyonight&hide_border=true&locale=pt_BR" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kelvinsilvaaa/kelvinsilvaaa/output/github-snake-dark.svg" />
+  <img alt="Cobrinha comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/kelvinsilvaaa/kelvinsilvaaa/output/github-snake.svg" />
+</picture>
 
 </div>
 
