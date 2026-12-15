@@ -24,11 +24,11 @@ jobs:
           else
             SAUDACAO="Boa noite! 🌙"
           fi
-          sed -i -E "s|(<text id=\"saudacao\"[^>]*>)[^<]*(</text>)|\1${SAUDACAO}\2|" assets/titulo.svg
+          sed -i -E "s|(<tspan id=\"saudacao\"[^>]*>)[^<]*(</tspan>)|\1${SAUDACAO}\2|" assets/codigo.svg
 
       - name: Salva se mudou
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/titulo.svg
+          git add assets/codigo.svg
           git diff --cached --quiet || (git commit -m "Atualiza saudação" && git push)
