@@ -21,18 +21,6 @@ Experiência com **ERP de Recursos Humanos**: gestão de plano de saúde, féria
 
 ---
 
-### ⚡ No que eu sou bom
-
-| | |
-|---|---|
-| 🧠 **Regra de negócio** | Traduzo processos complexos de RH em código que funciona |
-| 🧭 **Liderança técnica** | Organizo o time, reviso entregas e destravo problemas |
-| 🗄️ **Banco de dados** | Consultas e manutenção em SQL Server no dia a dia |
-| 🔌 **Integrações** | Criação e manutenção de APIs entre sistemas |
-| 🛠️ **Sistemas legados** | Evoluo código antigo sem quebrar o que está rodando |
-
----
-
 ### 🧰 Ferramentas do dia a dia
 
 <div align="center">
