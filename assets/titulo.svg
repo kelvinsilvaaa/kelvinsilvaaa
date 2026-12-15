@@ -5,7 +5,7 @@ text{font-family:"Fira Code","JetBrains Mono",Consolas,Menlo,"DejaVu Sans Mono",
 .f2{animation-delay:3s}.f3{animation-delay:6s}.f4{animation-delay:9s}
 </style>
 <text id="saudacao" class="f1" x="360" y="44" text-anchor="middle">Bom dia! ☀️</text>
-<text class="f2" x="360" y="44" text-anchor="middle">Tech Lead • Desenvolvedor Java</text>
+<text class="f2" x="360" y="44" text-anchor="middle">Desenvolvedor Java</text>
 <text class="f3" x="360" y="44" text-anchor="middle">Backend | APIs | SQL Server</text>
 <text class="f4" x="360" y="44" text-anchor="middle">Construindo com Spring Boot + Flutter 🚀</text>
 </svg>
