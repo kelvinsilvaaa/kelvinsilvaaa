@@ -1,21 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="820" height="264" viewBox="0 0 820 264">
 <style>
 text{font-family:"JetBrains Mono","Fira Code",Consolas,Menlo,"DejaVu Sans Mono",monospace;font-size:15px;white-space:pre}
-@keyframes l0{0%{transform:translateX(0)}3.750%{transform:translateX(0);animation-timing-function:steps(42,end)}15.682%{transform:translateX(408.0px)}96%{transform:translateX(408.0px)}100%{transform:translateX(408.0px)}}
+@keyframes l0{0%{transform:translateX(0)}3.750%{transform:translateX(0);animation-timing-function:steps(17,end)}8.580%{transform:translateX(183.0px)}96%{transform:translateX(183.0px)}100%{transform:translateX(183.0px)}}
 .c0{animation:l0 16.0s linear infinite}
-@keyframes l1{0%{transform:translateX(0)}17.244%{transform:translateX(0);animation-timing-function:steps(21,end)}23.210%{transform:translateX(191.0px)}96%{transform:translateX(191.0px)}100%{transform:translateX(191.0px)}}
+@keyframes l1{0%{transform:translateX(0)}10.142%{transform:translateX(0);animation-timing-function:steps(21,end)}16.108%{transform:translateX(191.0px)}96%{transform:translateX(191.0px)}100%{transform:translateX(191.0px)}}
 .c1{animation:l1 16.0s linear infinite}
-@keyframes l2{0%{transform:translateX(0)}24.773%{transform:translateX(0);animation-timing-function:steps(31,end)}33.580%{transform:translateX(281.0px)}96%{transform:translateX(281.0px)}100%{transform:translateX(281.0px)}}
+@keyframes l2{0%{transform:translateX(0)}17.670%{transform:translateX(0);animation-timing-function:steps(40,end)}29.034%{transform:translateX(362.0px)}96%{transform:translateX(362.0px)}100%{transform:translateX(362.0px)}}
 .c2{animation:l2 16.0s linear infinite}
-@keyframes l3{0%{transform:translateX(0)}35.142%{transform:translateX(0);animation-timing-function:steps(45,end)}47.926%{transform:translateX(407.0px)}96%{transform:translateX(407.0px)}100%{transform:translateX(407.0px)}}
+@keyframes l3{0%{transform:translateX(0)}30.597%{transform:translateX(0);animation-timing-function:steps(45,end)}43.381%{transform:translateX(407.0px)}96%{transform:translateX(407.0px)}100%{transform:translateX(407.0px)}}
 .c3{animation:l3 16.0s linear infinite}
-@keyframes l4{0%{transform:translateX(0)}49.489%{transform:translateX(0);animation-timing-function:steps(68,end)}68.807%{transform:translateX(614.0px)}96%{transform:translateX(614.0px)}100%{transform:translateX(614.0px)}}
+@keyframes l4{0%{transform:translateX(0)}44.943%{transform:translateX(0);animation-timing-function:steps(68,end)}64.261%{transform:translateX(614.0px)}96%{transform:translateX(614.0px)}100%{transform:translateX(614.0px)}}
 .c4{animation:l4 16.0s linear infinite}
-@keyframes l5{0%{transform:translateX(0)}70.369%{transform:translateX(0);animation-timing-function:steps(30,end)}78.892%{transform:translateX(272.0px)}96%{transform:translateX(272.0px)}100%{transform:translateX(272.0px)}}
+@keyframes l5{0%{transform:translateX(0)}65.824%{transform:translateX(0);animation-timing-function:steps(30,end)}74.347%{transform:translateX(272.0px)}96%{transform:translateX(272.0px)}100%{transform:translateX(272.0px)}}
 .c5{animation:l5 16.0s linear infinite}
-@keyframes l6{0%{transform:translateX(0)}80.455%{transform:translateX(0);animation-timing-function:steps(1,end)}81.392%{transform:translateX(11.0px)}96%{transform:translateX(11.0px)}100%{transform:translateX(11.0px)}}
+@keyframes l6{0%{transform:translateX(0)}75.909%{transform:translateX(0);animation-timing-function:steps(1,end)}76.847%{transform:translateX(11.0px)}96%{transform:translateX(11.0px)}100%{transform:translateX(11.0px)}}
 .c6{animation:l6 16.0s linear infinite}
-@keyframes cur{0%,82.95%{opacity:0}83.05%,86.08%{opacity:1}86.14%,89.20%{opacity:0}89.27%,92.33%{opacity:1}92.39%,95.45%{opacity:0}95.52%{opacity:1}96%,100%{opacity:0}}
+@keyframes cur{0%,78.41%{opacity:0}78.51%,81.53%{opacity:1}81.60%,84.66%{opacity:0}84.72%,87.78%{opacity:1}87.85%,90.91%{opacity:0}90.97%,95%{opacity:1}96%,100%{opacity:0}}
 .cur{animation:cur 16.0s linear infinite}
 </style>
 <defs><clipPath id="win"><rect width="820" height="264" rx="12"/></clipPath></defs>
@@ -24,9 +24,9 @@ text{font-family:"JetBrains Mono","Fira Code",Consolas,Menlo,"DejaVu Sans Mono",
 <rect width="820" height="34" fill="#16161e"/>
 <circle cx="22" cy="17" r="6" fill="#f7768e"/><circle cx="42" cy="17" r="6" fill="#e0af68"/><circle cx="62" cy="17" r="6" fill="#9ece6a"/>
 <text x="410.0" y="22" text-anchor="middle" style="font-size:13px" fill="#565f89">Kelvin.java</text>
-<text x="24" y="62" xml:space="preserve"><tspan fill="#565f89">// </tspan><tspan id="saudacao" fill="#565f89">Bom dia! ☀️</tspan><tspan fill="#565f89"> Bem-vindo ao meu perfil!</tspan></text>
+<text x="24" y="62" xml:space="preserve"><tspan fill="#565f89">// </tspan><tspan id="saudacao" fill="#565f89">Bom dia! ☀️</tspan></text>
 <text x="24" y="88" xml:space="preserve"><tspan fill="#bb9af7">public class </tspan><tspan fill="#7dcfff">Kelvin</tspan><tspan fill="#c0caf5"> {</tspan></text>
-<text x="24" y="114" xml:space="preserve"><tspan fill="#7dcfff">    String </tspan><tspan fill="#c0caf5">cargo</tspan><tspan fill="#c0caf5"> = </tspan><tspan fill="#9ece6a">&quot;Tech Lead&quot;</tspan><tspan fill="#c0caf5">;</tspan></text>
+<text x="24" y="114" xml:space="preserve"><tspan fill="#7dcfff">    String </tspan><tspan fill="#c0caf5">cargo</tspan><tspan fill="#c0caf5"> = </tspan><tspan fill="#9ece6a">&quot;Software Developer&quot;</tspan><tspan fill="#c0caf5">;</tspan></text>
 <text x="24" y="140" xml:space="preserve"><tspan fill="#7dcfff">    String </tspan><tspan fill="#c0caf5">area</tspan><tspan fill="#c0caf5">  = </tspan><tspan fill="#9ece6a">&quot;ERP de Recursos Humanos&quot;</tspan><tspan fill="#c0caf5">;</tspan></text>
 <text x="24" y="166" xml:space="preserve"><tspan fill="#7dcfff">    String[] </tspan><tspan fill="#c0caf5">stack</tspan><tspan fill="#c0caf5"> = { </tspan><tspan fill="#9ece6a">&quot;Java&quot;</tspan><tspan fill="#c0caf5">, </tspan><tspan fill="#9ece6a">&quot;Spring Boot&quot;</tspan><tspan fill="#c0caf5">, </tspan><tspan fill="#9ece6a">&quot;Kotlin&quot;</tspan><tspan fill="#c0caf5">, </tspan><tspan fill="#9ece6a">&quot;Flutter&quot;</tspan><tspan fill="#c0caf5"> };</tspan></text>
 <text x="24" y="192" xml:space="preserve"><tspan fill="#bb9af7">    boolean </tspan><tspan fill="#c0caf5">aprendendo</tspan><tspan fill="#c0caf5"> = </tspan><tspan fill="#ff9e64">true</tspan><tspan fill="#c0caf5">;</tspan></text>
