@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=7AA2F7&center=true&vCenter=true&width=650&height=70&lines=Bom+dia!+%E2%98%80%EF%B8%8F;Tech+Lead+%E2%80%A2+Desenvolvedor+Java;Backend+%7C+APIs+%7C+SQL+Server;Construindo+com+Spring+Boot+%2B+Flutter+%F0%9F%9A%80" alt="Saudação" />
+<img src="assets/titulo.svg" alt="Saudação" width="720" />
 
 <p>
   <img src="https://img.shields.io/badge/Java-f89820?style=for-the-badge&logo=openjdk&logoColor=white" />
