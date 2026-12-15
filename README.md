@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/titulo.svg" alt="Saudação" width="720" />
+<img src="assets/codigo.svg" alt="Editor de código digitando a classe Kelvin" width="100%" />
 
 <p>
   <img src="https://img.shields.io/badge/Java-f89820?style=for-the-badge&logo=openjdk&logoColor=white" />
@@ -11,10 +11,6 @@
   <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge" />
 </p>
 
-</div>
-
-<div align="center">
-<img src="assets/codigo.svg" alt="Editor de código digitando a classe Kelvin" width="100%" />
 </div>
 
 ---
