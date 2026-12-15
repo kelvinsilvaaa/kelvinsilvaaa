@@ -18,17 +18,17 @@ jobs:
         run: |
           HORA=$(TZ=America/Sao_Paulo date +%-H)
           if [ "$HORA" -ge 5 ] && [ "$HORA" -lt 12 ]; then
-            SAUDACAO="Bom+dia!+%E2%98%80%EF%B8%8F"
+            SAUDACAO="Bom dia! ☀️"
           elif [ "$HORA" -ge 12 ] && [ "$HORA" -lt 18 ]; then
-            SAUDACAO="Boa+tarde!+%F0%9F%8C%A4%EF%B8%8F"
+            SAUDACAO="Boa tarde! 🌤️"
           else
-            SAUDACAO="Boa+noite!+%F0%9F%8C%99"
+            SAUDACAO="Boa noite! 🌙"
           fi
-          sed -i -E "s|(lines=)[^;]*;|\1${SAUDACAO};|" README.md
+          sed -i -E "s|(<text id=\"saudacao\"[^>]*>)[^<]*(</text>)|\1${SAUDACAO}\2|" assets/titulo.svg
 
       - name: Salva se mudou
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
+          git add assets/titulo.svg
           git diff --cached --quiet || (git commit -m "Atualiza saudação" && git push)
