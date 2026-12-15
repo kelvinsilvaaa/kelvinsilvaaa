@@ -1,0 +1,34 @@
+name: Saudação do perfil
+
+on:
+  schedule:
+    - cron: "0 9,15,21 * * *" # 6h, 12h e 18h no horário de Brasília
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  saudacao:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Atualiza a saudação conforme o horário de Brasília
+        run: |
+          HORA=$(TZ=America/Sao_Paulo date +%-H)
+          if [ "$HORA" -ge 5 ] && [ "$HORA" -lt 12 ]; then
+            SAUDACAO="Bom+dia!+%E2%98%80%EF%B8%8F"
+          elif [ "$HORA" -ge 12 ] && [ "$HORA" -lt 18 ]; then
+            SAUDACAO="Boa+tarde!+%F0%9F%8C%A4%EF%B8%8F"
+          else
+            SAUDACAO="Boa+noite!+%F0%9F%8C%99"
+          fi
+          sed -i -E "s|(lines=)[^;]*;|\1${SAUDACAO};|" README.md
+
+      - name: Salva se mudou
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || (git commit -m "Atualiza saudação" && git push)
