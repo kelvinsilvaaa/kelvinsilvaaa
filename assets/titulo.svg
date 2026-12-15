@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="70" viewBox="0 0 720 70">
+<style>
+text{font-family:"Fira Code","JetBrains Mono",Consolas,Menlo,"DejaVu Sans Mono",monospace;font-size:26px;font-weight:600;fill:#7AA2F7;opacity:0;animation:frase 12s ease-in-out infinite both}
+@keyframes frase{0%{opacity:0;transform:translateY(8px)}4%{opacity:1;transform:translateY(0)}21%{opacity:1;transform:translateY(0)}25%{opacity:0;transform:translateY(-8px)}100%{opacity:0;transform:translateY(-8px)}}
+.f2{animation-delay:3s}.f3{animation-delay:6s}.f4{animation-delay:9s}
+</style>
+<text id="saudacao" class="f1" x="360" y="44" text-anchor="middle">Bom dia! ☀️</text>
+<text class="f2" x="360" y="44" text-anchor="middle">Tech Lead • Desenvolvedor Java</text>
+<text class="f3" x="360" y="44" text-anchor="middle">Backend | APIs | SQL Server</text>
+<text class="f4" x="360" y="44" text-anchor="middle">Construindo com Spring Boot + Flutter 🚀</text>
+</svg>
