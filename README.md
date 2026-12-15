@@ -21,16 +21,6 @@ Experiência com **ERP de Recursos Humanos**: gestão de plano de saúde, féria
 
 ---
 
-### 🧰 Ferramentas do dia a dia
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=java,kotlin,spring,flutter,dart,git,github,postman,idea&theme=dark" />
-
-</div>
-
----
-
 ### 🚀 Projetos
 
 **📱 AREL** · *em desenvolvimento*<br>
@@ -56,7 +46,5 @@ App que estou construindo na faculdade, com backend em **Spring Boot** e app em 
 ### 📫 Vamos conversar?
 
 <a href="mailto:kelvinsilvaempresa@gmail.com"><img src="https://img.shields.io/badge/Gmail-kelvinsilvaempresa@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-
-<img src="https://komarev.com/ghpvc/?username=kelvinsilvaaa&color=7aa2f7&style=flat-square&label=visitas+no+perfil" />
 
 </div>
