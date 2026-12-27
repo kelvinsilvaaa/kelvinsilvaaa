@@ -24,7 +24,7 @@ text{font-family:"JetBrains Mono","Fira Code",Consolas,Menlo,"DejaVu Sans Mono",
 <rect width="820" height="34" fill="#16161e"/>
 <circle cx="22" cy="17" r="6" fill="#f7768e"/><circle cx="42" cy="17" r="6" fill="#e0af68"/><circle cx="62" cy="17" r="6" fill="#9ece6a"/>
 <text x="410.0" y="22" text-anchor="middle" style="font-size:13px" fill="#565f89">Kelvin.java</text>
-<text x="24" y="62" xml:space="preserve"><tspan fill="#565f89">// </tspan><tspan id="saudacao" fill="#565f89">Boa noite! 🌙</tspan></text>
+<text x="24" y="62" xml:space="preserve"><tspan fill="#565f89">// </tspan><tspan id="saudacao" fill="#565f89">Boa tarde! 🌤️</tspan></text>
 <text x="24" y="88" xml:space="preserve"><tspan fill="#bb9af7">public class </tspan><tspan fill="#7dcfff">Kelvin</tspan><tspan fill="#c0caf5"> {</tspan></text>
 <text x="24" y="114" xml:space="preserve"><tspan fill="#7dcfff">    String </tspan><tspan fill="#c0caf5">cargo</tspan><tspan fill="#c0caf5"> = </tspan><tspan fill="#9ece6a">&quot;Software Developer&quot;</tspan><tspan fill="#c0caf5">;</tspan></text>
 <text x="24" y="140" xml:space="preserve"><tspan fill="#7dcfff">    String </tspan><tspan fill="#c0caf5">area</tspan><tspan fill="#c0caf5">  = </tspan><tspan fill="#9ece6a">&quot;ERP de Recursos Humanos&quot;</tspan><tspan fill="#c0caf5">;</tspan></text>
